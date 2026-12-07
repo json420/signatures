@@ -1313,6 +1313,7 @@ dependencies = [
  "const-oid",
  "criterion",
  "crypto-bigint",
+ "crypto-common",
  "ctr",
  "digest",
  "hex",
